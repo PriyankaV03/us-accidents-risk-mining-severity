@@ -1,0 +1,208 @@
+itemset,itemset_size,count,support_percent
+Visibility=Good,1,89321,89.641018
+Light=Day,1,68375,68.619973
+Light=Day | Visibility=Good,2,61802,62.023424
+Weather=Clear/Fair,1,43649,43.805385
+Visibility=Good | Weather=Clear/Fair,2,43294,43.449113
+Weather=Cloudy,1,40982,41.12883
+Visibility=Good | Weather=Cloudy,2,39602,39.743886
+Time=Afternoon,1,36933,37.065323
+Light=Day | Time=Afternoon,2,34773,34.897584
+Time=Afternoon | Visibility=Good,2,34007,34.12884
+Time=Morning,1,33931,34.052568
+Light=Day | Time=Afternoon | Visibility=Good,3,32091,32.205975
+Light=Night,1,30938,31.048844
+Time=Morning | Visibility=Good,2,29572,29.67795
+Light=Day | Weather=Cloudy,2,29291,29.395944
+Light=Day | Weather=Clear/Fair,2,29248,29.352789
+Light=Day | Visibility=Good | Weather=Clear/Fair,3,29071,29.175155
+Light=Day | Time=Morning,2,28937,29.040675
+Light=Day | Visibility=Good | Weather=Cloudy,3,28434,28.535873
+Light=Night | Visibility=Good,2,27272,27.36971
+Light=Day | Time=Morning | Visibility=Good,3,25356,25.446845
+Time=Evening,1,18728,18.795099
+Time=Evening | Visibility=Good,2,17040,17.101051
+Time=Afternoon | Weather=Cloudy,2,15987,16.044278
+Time=Afternoon | Weather=Clear/Fair,2,15945,16.002128
+Time=Afternoon | Visibility=Good | Weather=Clear/Fair,3,15899,15.955963
+Time=Afternoon | Visibility=Good | Weather=Cloudy,3,15713,15.769296
+Light=Day | Time=Afternoon | Weather=Cloudy,3,15110,15.164136
+Light=Day | Time=Afternoon | Weather=Clear/Fair,3,15004,15.057756
+Road=TrafficSignal,1,14805,14.858043
+Time=Morning | Weather=Cloudy,2,14419,14.47066
+Light=Night | Weather=Clear/Fair,2,14257,14.30808
+Light=Night | Time=Evening,2,14122,14.172596
+Light=Night | Visibility=Good | Weather=Clear/Fair,3,14079,14.129442
+Time=Morning | Weather=Clear/Fair,2,13960,14.010016
+Time=Morning | Visibility=Good | Weather=Clear/Fair,3,13794,13.843421
+Time=Morning | Visibility=Good | Weather=Cloudy,3,13699,13.748081
+Road=TrafficSignal | Visibility=Good,2,13623,13.671808
+Light=Night | Time=Evening | Visibility=Good,3,12743,12.788656
+Light=Day | Time=Morning | Weather=Cloudy,3,12327,12.371165
+Light=Day | Time=Morning | Weather=Clear/Fair,3,12042,12.085144
+Light=Night | Weather=Cloudy,2,11606,11.647582
+Road=Crossing,1,11299,11.339482
+Light=Night | Visibility=Good | Weather=Cloudy,3,11085,11.124715
+Light=Day | Road=TrafficSignal,2,10928,10.967153
+Road=Crossing | Visibility=Good,2,10493,10.530594
+Light=Day | Road=TrafficSignal | Visibility=Good,3,10102,10.138193
+Time=Overnight,1,10051,10.087011
+Light=Night | Time=Overnight,2,9882,9.917405
+Time=Evening | Weather=Clear/Fair,2,9072,9.104503
+Time=Evening | Visibility=Good | Weather=Clear/Fair,3,9011,9.043285
+Time=Overnight | Visibility=Good,2,8702,8.733177
+Light=Night | Time=Overnight | Visibility=Good,3,8564,8.594683
+Light=Day | Road=Crossing,2,8399,8.429092
+Light=Day | Road=Crossing | Visibility=Good,3,7833,7.861064
+Weather=Rain/Storm,1,7717,7.744648
+Road=Junction,1,7401,7.427516
+Road=Crossing | Road=TrafficSignal,2,7065,7.090312
+Time=Evening | Weather=Cloudy,2,7017,7.04214
+Light=Night | Time=Evening | Weather=Clear/Fair,3,6892,6.916693
+Time=Evening | Visibility=Good | Weather=Cloudy,3,6821,6.845438
+Road=TrafficSignal | Weather=Cloudy,2,6730,6.754112
+Road=Junction | Visibility=Good,2,6585,6.608593
+Road=Crossing | Road=TrafficSignal | Visibility=Good,3,6540,6.563431
+Road=TrafficSignal | Visibility=Good | Weather=Cloudy,3,6523,6.546371
+Road=TrafficSignal | Weather=Clear/Fair,2,6310,6.332607
+Road=TrafficSignal | Visibility=Good | Weather=Clear/Fair,3,6262,6.284435
+Road=TrafficSignal | Time=Morning,2,5893,5.914113
+Light=Day | Weather=Rain/Storm,2,5409,5.428379
+Road=TrafficSignal | Time=Morning | Visibility=Good,3,5302,5.320996
+Road=TrafficSignal | Time=Afternoon,2,5284,5.302931
+Light=Day | Road=Crossing | Road=TrafficSignal,3,5238,5.256767
+Road=Crossing | Weather=Cloudy,2,5213,5.231677
+Light=Night | Time=Evening | Weather=Cloudy,3,5199,5.217627
+Light=Day | Road=TrafficSignal | Time=Morning,3,5147,5.165441
+Light=Day | Road=TrafficSignal | Weather=Cloudy,3,5131,5.149383
+Road=Crossing | Visibility=Good | Weather=Cloudy,3,5076,5.094186
+Light=Day | Road=TrafficSignal | Time=Afternoon,3,5013,5.030961
+Road=TrafficSignal | Time=Afternoon | Visibility=Good,3,4965,4.982789
+Light=Day | Road=Junction,2,4930,4.947663
+Light=Night | Time=Morning,2,4903,4.920566
+Visibility=Moderate,1,4872,4.889455
+Visibility=Good | Weather=Rain/Storm,2,4824,4.841283
+Road=Crossing | Weather=Clear/Fair,2,4800,4.817197
+Road=Crossing | Visibility=Good | Weather=Clear/Fair,3,4770,4.78709
+Time=Overnight | Weather=Clear/Fair,2,4672,4.688739
+Light=Night | Time=Overnight | Weather=Clear/Fair,3,4594,4.610459
+Time=Overnight | Visibility=Good | Weather=Clear/Fair,3,4590,4.606445
+Light=Day | Time=Evening,2,4526,4.542216
+Light=Day | Road=TrafficSignal | Weather=Clear/Fair,3,4516,4.53218
+Light=Day | Road=Junction | Visibility=Good,3,4422,4.437843
+Road=Crossing | Time=Afternoon,2,4369,4.384653
+Light=Day | Time=Evening | Visibility=Good,3,4236,4.251177
+Road=Crossing | Time=Morning,2,4189,4.204008
+Light=Day | Road=Crossing | Time=Afternoon,3,4184,4.19899
+Light=Night | Time=Morning | Visibility=Good,3,4150,4.164869
+Road=Crossing | Time=Afternoon | Visibility=Good,3,4139,4.153829
+Light=Day | Road=Crossing | Weather=Cloudy,3,4036,4.05046
+Light=Night | Road=TrafficSignal,2,3867,3.880855
+Road=Crossing | Time=Morning | Visibility=Good,3,3804,3.817629
+Light=Day | Road=Crossing | Time=Morning,3,3662,3.67512
+Time=Overnight | Weather=Cloudy,2,3559,3.571751
+Light=Night | Road=TrafficSignal | Visibility=Good,3,3513,3.525586
+Light=Night | Time=Overnight | Weather=Cloudy,3,3504,3.516554
+Light=Day | Road=Crossing | Weather=Clear/Fair,3,3433,3.4453
+Time=Overnight | Visibility=Good | Weather=Cloudy,3,3369,3.38107
+Light=Day | Visibility=Good | Weather=Rain/Storm,3,3300,3.311823
+Road=Crossing | Road=TrafficSignal | Weather=Cloudy,3,3297,3.308812
+Visibility=Low,1,3208,3.219494
+Road=Junction | Weather=Cloudy,2,3135,3.146232
+Light=Day | Visibility=Moderate,2,3134,3.145228
+Road=Junction | Weather=Clear/Fair,2,3101,3.11211
+Road=Junction | Visibility=Good | Weather=Clear/Fair,3,3079,3.090031
+Road=Junction | Visibility=Good | Weather=Cloudy,3,3033,3.043867
+Time=Afternoon | Weather=Rain/Storm,2,2974,2.984655
+Road=Crossing | Road=TrafficSignal | Weather=Clear/Fair,3,2957,2.967594
+Light=Night | Road=Crossing,2,2889,2.899351
+Light=Day | Time=Afternoon | Weather=Rain/Storm,3,2848,2.858204
+Road=Crossing | Road=TrafficSignal | Time=Morning,3,2839,2.849172
+Road=Stop,1,2763,2.772899
+Weather=Fog/Haze,1,2713,2.72272
+Road=Junction | Time=Afternoon,2,2699,2.70867
+Road=TrafficSignal | Time=Morning | Weather=Cloudy,3,2690,2.699638
+Light=Night | Road=Crossing | Visibility=Good,3,2651,2.660498
+Road=TrafficSignal | Time=Afternoon | Weather=Cloudy,3,2564,2.573186
+Time=Morning | Weather=Rain/Storm,2,2543,2.552111
+Light=Day | Road=Junction | Time=Afternoon,3,2529,2.538061
+Road=Stop | Visibility=Good,2,2501,2.509961
+Road=TrafficSignal | Time=Evening,2,2494,2.502935
+Road=Crossing | Road=TrafficSignal | Time=Afternoon,3,2494,2.502935
+Road=Junction | Time=Afternoon | Visibility=Good,3,2489,2.497918
+Light=Night | Road=Junction,2,2446,2.454764
+Road=TrafficSignal | Time=Morning | Weather=Clear/Fair,3,2438,2.446735
+Road=Junction | Time=Morning,2,2402,2.410606
+Road=TrafficSignal | Time=Evening | Visibility=Good,3,2348,2.356412
+Light=Night | Weather=Rain/Storm,2,2284,2.292183
+Weather=Snow/Ice,1,2183,2.190821
+Light=Day | Road=Junction | Weather=Cloudy,3,2170,2.177775
+Road=Crossing | Time=Afternoon | Weather=Cloudy,3,2169,2.176771
+Time=Morning | Visibility=Moderate,2,2150,2.157703
+Visibility=Moderate | Weather=Rain/Storm,2,2148,2.155696
+Light=Night | Road=Junction | Visibility=Good,3,2142,2.149674
+Light=Day | Time=Evening | Weather=Clear/Fair,3,2137,2.144656
+Road=TrafficSignal | Time=Afternoon | Weather=Clear/Fair,3,2136,2.143653
+Light=Day | Time=Morning | Weather=Rain/Storm,3,2127,2.134621
+Light=Night | Time=Morning | Weather=Cloudy,3,2063,2.070391
+Light=Day | Road=Junction | Time=Morning,3,2062,2.069388
+Road=Junction | Time=Morning | Visibility=Good,3,2056,2.063366
+Light=Night | Time=Afternoon,2,2031,2.038277
+Light=Day | Road=Junction | Weather=Clear/Fair,3,2026,2.033259
+Light=Day | Visibility=Low,2,2006,2.013187
+Road=Crossing | Time=Morning | Weather=Cloudy,3,1953,1.959997
+Time=Afternoon | Visibility=Good | Weather=Rain/Storm,3,1951,1.95799
+Light=Day | Road=Stop,2,1929,1.935911
+Road=Crossing | Time=Evening,2,1882,1.888743
+Light=Night | Time=Morning | Weather=Clear/Fair,3,1881,1.887739
+Light=Night | Road=Crossing | Road=TrafficSignal,3,1824,1.830535
+Light=Night | Time=Afternoon | Visibility=Good,3,1815,1.821503
+Light=Day | Time=Evening | Weather=Cloudy,3,1804,1.810463
+Road=Crossing | Time=Evening | Visibility=Good,3,1791,1.797417
+Light=Night | Road=TrafficSignal | Weather=Clear/Fair,3,1789,1.79541
+Light=Day | Time=Morning | Visibility=Moderate,3,1767,1.773331
+Light=Day | Road=Stop | Visibility=Good,3,1761,1.767309
+Light=Night | Road=TrafficSignal | Time=Evening,3,1747,1.753259
+Road=Crossing | Time=Morning | Weather=Clear/Fair,3,1735,1.741216
+Road=Crossing | Time=Afternoon | Weather=Clear/Fair,3,1733,1.739209
+Light=Night | Visibility=Moderate,2,1727,1.733187
+Light=Day | Weather=Fog/Haze,2,1680,1.686019
+Light=Night | Road=TrafficSignal | Weather=Cloudy,3,1597,1.602722
+Light=Day | Visibility=Moderate | Weather=Rain/Storm,3,1541,1.546521
+Light=Night | Visibility=Good | Weather=Rain/Storm,3,1508,1.513403
+Time=Morning | Visibility=Low,2,1496,1.50136
+Road=Junction | Time=Evening,2,1451,1.456199
+Time=Evening | Weather=Rain/Storm,2,1415,1.42007
+Time=Morning | Visibility=Good | Weather=Rain/Storm,3,1402,1.407023
+Light=Night | Road=Crossing | Weather=Clear/Fair,3,1363,1.367883
+Time=Morning | Weather=Fog/Haze,2,1350,1.354837
+Light=Night | Road=Crossing | Time=Evening,3,1347,1.351826
+Road=Stop | Weather=Clear/Fair,2,1311,1.315697
+Time=Afternoon | Visibility=Moderate,2,1307,1.311683
+Road=Junction | Time=Evening | Visibility=Good,3,1300,1.304658
+Road=Stop | Visibility=Good | Weather=Clear/Fair,3,1297,1.301647
+Light=Day | Weather=Snow/Ice,2,1230,1.234407
+Road=TrafficSignal | Time=Evening | Weather=Clear/Fair,3,1226,1.230393
+Light=Day | Time=Afternoon | Visibility=Moderate,3,1216,1.220357
+Light=Day | Time=Morning | Visibility=Low,3,1215,1.219353
+Road=Crossing | Road=TrafficSignal | Time=Evening,3,1194,1.198278
+Road=Junction | Time=Afternoon | Weather=Cloudy,3,1192,1.196271
+Light=Night | Visibility=Low,2,1183,1.187238
+Light=Night | Road=Crossing | Weather=Cloudy,3,1174,1.178206
+Road=Junction | Time=Afternoon | Weather=Clear/Fair,3,1143,1.147095
+Road=TrafficSignal | Time=Overnight,2,1134,1.138063
+Light=Day | Time=Morning | Weather=Fog/Haze,3,1119,1.123009
+Light=Night | Road=Junction | Time=Evening,3,1115,1.118995
+Light=Night | Road=TrafficSignal | Time=Overnight,3,1109,1.112973
+Road=Stop | Weather=Cloudy,2,1102,1.105948
+Visibility=Low | Weather=Fog/Haze,2,1093,1.096916
+Visibility=Low | Weather=Snow/Ice,2,1074,1.077848
+Light=Night | Road=Junction | Weather=Clear/Fair,3,1066,1.069819
+Road=Junction | Time=Morning | Weather=Cloudy,3,1059,1.062794
+Road=Stop | Visibility=Good | Weather=Cloudy,3,1057,1.060787
+Light=Night | Weather=Fog/Haze,2,1023,1.026665
+Visibility=Moderate | Weather=Cloudy,2,1023,1.026665
+Road=TrafficSignal | Weather=Rain/Storm,2,1017,1.020644
+Road=TrafficSignal | Time=Evening | Weather=Cloudy,3,1014,1.017633
+Road=TrafficSignal | Time=Overnight | Visibility=Good,3,1008,1.011611
+Road=Stop | Time=Afternoon,2,1000,1.003583

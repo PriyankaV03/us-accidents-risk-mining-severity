@@ -1,0 +1,13 @@
+Source,Has_Junction,Has_Cloudy,Accidents,High_Severity_Count,High_Severity_Pct
+Source1,False,False,31501,2130,6.76
+Source1,False,True,19035,1734,9.11
+Source1,True,False,3008,348,11.57
+Source1,True,True,2089,297,14.22
+Source2,False,False,22214,7108,32.0
+Source2,False,True,18364,6140,33.43
+Source2,True,False,1206,689,57.13
+Source2,True,True,998,600,60.12
+Source3,False,False,680,196,28.82
+Source3,False,True,448,133,29.69
+Source3,True,False,52,25,48.08
+Source3,True,True,48,22,45.83

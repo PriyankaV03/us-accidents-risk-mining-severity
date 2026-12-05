@@ -1,0 +1,1 @@
+SON results for CIS 5570. All files are generated from the cleaned 100K, 500K, and 1M US Accidents samples. Timings are three-run medians of the two SON passes on cached RDDs; data preparation is excluded. Severity 3-4 represents greater reported traffic impact, not injuries.

@@ -1,0 +1,5 @@
+Has_Junction,Has_Cloudy,Accidents,High_Severity_Count,High_Severity_Pct
+False,False,54395,9434,17.34
+False,True,37847,8007,21.16
+True,False,4266,1062,24.89
+True,True,3135,919,29.31
