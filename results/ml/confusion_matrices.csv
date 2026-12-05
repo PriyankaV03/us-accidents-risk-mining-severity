@@ -1,0 +1,4 @@
+Model,TN,FP,FN,TP
+Majority baseline,16105,0,3918,0
+Decision Tree,16105,0,3918,0
+Weighted Decision Tree,9515,6590,1647,2271
