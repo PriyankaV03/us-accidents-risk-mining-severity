@@ -1,0 +1,4 @@
+sample,transactions,support_count,partitions,candidates,frequent_itemsets,median_total_seconds
+100K,99643,997,4,214,207,3.2879719429998886
+500K,500602,5007,4,211,204,15.375607557999956
+1M,1000216,10003,4,208,204,31.023575140000048

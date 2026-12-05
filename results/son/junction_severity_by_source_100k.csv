@@ -1,0 +1,7 @@
+Source,Has_Junction,Accidents,High_Severity_Count,High_Severity_Pct
+Source1,False,50536,3864,7.65
+Source1,True,5097,645,12.65
+Source2,False,40578,13248,32.65
+Source2,True,2204,1289,58.48
+Source3,False,1128,329,29.17
+Source3,True,100,47,47.0

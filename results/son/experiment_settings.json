@@ -1,0 +1,24 @@
+{
+  "dataset": "US Accidents (2016-2023), cleaned nested samples",
+  "samples": {
+    "100K": 99643,
+    "500K": 500602,
+    "1M": 1000216
+  },
+  "support_fraction": 0.01,
+  "support_100k_2pct": 1993,
+  "max_itemset_size": 3,
+  "baseline_partitions": 4,
+  "partition_configs": [
+    4,
+    8,
+    16
+  ],
+  "benchmark_repeats": 3,
+  "timing_scope": "SON local candidate generation and global counting only; excludes data loading, repartitioning, initial caching, and upfront count",
+  "spark_version": "4.0.5",
+  "spark_master": "local[2]",
+  "python_version": "3.13.18",
+  "validation": "Toy-data reference and independent exact counting on 100K at 1% support",
+  "severity_definition": "Higher traffic impact = Severity 3 or 4, not injury severity"
+}
