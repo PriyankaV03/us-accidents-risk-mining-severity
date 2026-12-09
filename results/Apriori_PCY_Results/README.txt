@@ -1,0 +1,1 @@
+Detailed analysis: all three samples at 1% support. Performance: all three samples at 1% and 2%, single-run timing. Severity represents reported traffic impact. Full Apriori and SON runtimes are not directly comparable unless itemset scope and timing settings match.

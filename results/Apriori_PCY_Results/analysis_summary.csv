@@ -1,0 +1,4 @@
+Dataset,Transactions,Frequent_Itemsets,Frequent_Pairs,Rules,Filtered_Rules,Interesting_Rules,Severity_Rules,Filtered_Severity_Rules,Interesting_Severity_Rules
+100K,99643,299,80,2566,421,26,338,266,0
+500K,500602,295,78,2478,411,23,333,264,0
+1M,1000216,295,78,2478,412,23,333,264,0

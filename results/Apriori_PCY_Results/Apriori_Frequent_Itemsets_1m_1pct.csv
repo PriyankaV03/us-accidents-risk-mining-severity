@@ -1,0 +1,296 @@
+Itemset,Itemset_Size,Support_Count,Support
+['Visibility=Moderate'],1,48946,0.04893542994713142
+['Weather=Cloudy'],1,410332,0.4102433874283155
+['Time=Evening'],1,186869,0.18682864501267726
+['Time=Overnight'],1,100570,0.10054828157118062
+['Visibility=Good'],1,896839,0.8966453246098842
+['Road=Stop'],1,27568,0.027562046597934847
+['Light=Night'],1,307333,0.3072666304078319
+['Road=Junction'],1,73685,0.07366908747710495
+['Weather=Rain/Storm'],1,77020,0.0770033672726691
+['Time=Afternoon'],1,373482,0.37340134530941316
+['Road=TrafficSignal'],1,148448,0.1484159421564942
+['Weather=Snow/Ice'],1,21637,0.02163232741727787
+['Visibility=Low'],1,31513,0.03150619466195302
+['Weather=Fog/Haze'],1,26138,0.026132355411231174
+['Time=Morning'],1,339295,0.33922172810672896
+['Light=Day'],1,689842,0.6896930263063178
+['Road=Crossing'],1,113103,0.11307857502779399
+['Weather=Clear/Fair'],1,440622,0.4405268462012205
+"['Light=Day', 'Weather=Cloudy']",2,294957,0.29489330304654193
+"['Road=TrafficSignal', 'Time=Morning']",2,58514,0.058501363705439624
+"['Road=TrafficSignal', 'Visibility=Good']",2,136614,0.13658449774848633
+"['Time=Morning', 'Visibility=Good']",2,295648,0.29558415382277425
+"['Light=Day', 'Visibility=Moderate']",2,31055,0.031048293568589184
+"['Time=Morning', 'Weather=Rain/Storm']",2,25183,0.025177561646684315
+"['Time=Afternoon', 'Visibility=Good']",2,344011,0.3439367096707111
+"['Light=Night', 'Time=Evening']",2,140504,0.14047365768993897
+"['Light=Night', 'Weather=Cloudy']",2,114504,0.11447927247714494
+"['Time=Evening', 'Weather=Cloudy']",2,69150,0.06913506682556568
+"['Light=Night', 'Visibility=Moderate']",2,17733,0.017729170499172178
+"['Light=Day', 'Visibility=Low']",2,20045,0.020040671215017555
+"['Light=Day', 'Weather=Snow/Ice']",2,11988,0.011985411151191342
+"['Visibility=Low', 'Weather=Snow/Ice']",2,10845,0.01084265798587505
+"['Light=Day', 'Weather=Fog/Haze']",2,16469,0.01646544346421173
+"['Time=Morning', 'Weather=Clear/Fair']",2,141513,0.1414824397930047
+"['Visibility=Good', 'Weather=Clear/Fair']",2,436942,0.4368476409095635
+"['Road=Junction', 'Time=Morning']",2,23770,0.023764866788773625
+"['Road=Junction', 'Visibility=Good']",2,65586,0.0655718364833196
+"['Light=Night', 'Visibility=Low']",2,11353,0.01135054828157118
+"['Visibility=Moderate', 'Weather=Cloudy']",2,10541,0.01053872363569469
+"['Visibility=Low', 'Weather=Fog/Haze']",2,10422,0.010419749334143824
+"['Light=Night', 'Time=Overnight']",2,98925,0.09890363681444808
+"['Road=Junction', 'Time=Afternoon']",2,27037,0.02703116126916586
+"['Light=Night', 'Road=Crossing']",2,28942,0.028935749878026346
+"['Road=Crossing', 'Weather=Cloudy']",2,52515,0.052503659209610726
+"['Time=Overnight', 'Weather=Cloudy']",2,36089,0.03608120645940477
+"['Time=Afternoon', 'Weather=Clear/Fair']",2,161201,0.16116618810336966
+"['Road=TrafficSignal', 'Weather=Clear/Fair']",2,63093,0.06307937485503132
+"['Light=Day', 'Road=Crossing']",2,84050,0.08403184912058995
+"['Light=Day', 'Road=Stop']",2,19181,0.019176857798715478
+"['Road=Stop', 'Weather=Cloudy']",2,10789,0.01078667007926288
+"['Visibility=Good', 'Weather=Rain/Storm']",2,48043,0.04803262495301015
+"['Road=TrafficSignal', 'Time=Afternoon']",2,53726,0.05371439769009894
+"['Light=Day', 'Time=Evening']",2,45710,0.04570012877218521
+"['Road=Crossing', 'Time=Evening']",2,19000,0.018995896886272564
+"['Time=Afternoon', 'Weather=Rain/Storm']",2,29914,0.029907539971366186
+"['Road=TrafficSignal', 'Weather=Rain/Storm']",2,10184,0.010181800731042094
+"['Road=Junction', 'Weather=Clear/Fair']",2,31157,0.031150271541347068
+"['Light=Day', 'Road=TrafficSignal']",2,109491,0.10946735505130892
+"['Light=Day', 'Time=Morning']",2,291075,0.29101214137746245
+"['Light=Day', 'Visibility=Good']",2,624101,0.6239662232957681
+"['Road=TrafficSignal', 'Weather=Cloudy']",2,67770,0.06775536484119431
+"['Time=Morning', 'Weather=Cloudy']",2,143016,0.14298511521511353
+"['Visibility=Good', 'Weather=Cloudy']",2,396261,0.3961754261079607
+"['Light=Day', 'Weather=Rain/Storm']",2,53814,0.05380237868620378
+"['Time=Morning', 'Visibility=Moderate']",2,21265,0.021260407751925583
+"['Visibility=Moderate', 'Weather=Rain/Storm']",2,21658,0.021653322882257433
+"['Light=Day', 'Time=Afternoon']",2,351726,0.35165004359058444
+"['Time=Afternoon', 'Weather=Cloudy']",2,162077,0.1620419989282315
+"['Light=Night', 'Visibility=Good']",2,270376,0.27031761139593846
+"['Time=Evening', 'Visibility=Good']",2,170243,0.17020623545314212
+"['Light=Night', 'Road=TrafficSignal']",2,38839,0.038830612587681064
+"['Light=Night', 'Time=Morning']",2,47321,0.047310780871331795
+"['Time=Morning', 'Visibility=Low']",2,14943,0.01493977300903005
+"['Time=Morning', 'Weather=Fog/Haze']",2,13006,0.013003191310676893
+"['Light=Day', 'Weather=Clear/Fair']",2,297231,0.2971668119686148
+"['Light=Day', 'Road=Junction']",2,49075,0.049064402089148744
+"['Road=Junction', 'Weather=Cloudy']",2,30898,0.030891327473265773
+"['Road=Crossing', 'Road=TrafficSignal']",2,70623,0.07060774872627512
+"['Road=Crossing', 'Visibility=Good']",2,105125,0.10510229790365282
+"['Road=TrafficSignal', 'Time=Overnight']",2,11024,0.011021619330224672
+"['Time=Overnight', 'Visibility=Good']",2,86937,0.08691822566325674
+"['Road=Crossing', 'Time=Morning']",2,41261,0.04125208954865749
+"['Light=Night', 'Weather=Clear/Fair']",2,142084,0.14205331648363953
+"['Time=Overnight', 'Weather=Clear/Fair']",2,46710,0.04669991281883113
+"['Road=Crossing', 'Weather=Clear/Fair']",2,47650,0.0476397098226783
+"['Road=Stop', 'Visibility=Good']",2,25101,0.02509557935485935
+"['Light=Night', 'Weather=Rain/Storm']",2,22931,0.022926047973637693
+"['Road=Crossing', 'Time=Afternoon']",2,44118,0.044108472569924895
+"['Time=Evening', 'Weather=Clear/Fair']",2,91198,0.09117830548601502
+"['Road=TrafficSignal', 'Time=Evening']",2,25184,0.025178561430730963
+"['Time=Afternoon', 'Visibility=Moderate']",2,13516,0.013513081174466316
+"['Light=Night', 'Road=Junction']",2,24357,0.024351740024154783
+"['Road=Junction', 'Time=Evening']",2,14253,0.014249922016844361
+"['Road=Stop', 'Weather=Clear/Fair']",2,13357,0.013354115511049614
+"['Light=Night', 'Time=Afternoon']",2,20583,0.020578555032113064
+"['Time=Evening', 'Weather=Rain/Storm']",2,14202,0.014198933030465419
+"['Light=Day', 'Road=TrafficSignal', 'Weather=Cloudy']",3,51962,0.051950778631815527
+"['Light=Day', 'Time=Morning', 'Weather=Cloudy']",3,123272,0.1232453789981364
+"['Light=Day', 'Visibility=Good', 'Weather=Cloudy']",3,286121,0.2860592112103786
+"['Road=TrafficSignal', 'Time=Morning', 'Visibility=Good']",3,52593,0.05258164236524911
+"['Light=Day', 'Time=Morning', 'Visibility=Moderate']",3,17465,0.01746122837467107
+"['Light=Day', 'Visibility=Moderate', 'Weather=Rain/Storm']",3,15221,0.015217712973997616
+"['Light=Day', 'Time=Afternoon', 'Weather=Cloudy']",3,153095,0.1530619386212578
+"['Light=Night', 'Time=Evening', 'Visibility=Good']",3,126598,0.12657066073728074
+"['Light=Night', 'Visibility=Good', 'Weather=Cloudy']",3,109289,0.10926539867388645
+"['Time=Evening', 'Visibility=Good', 'Weather=Cloudy']",3,67231,0.06721648124005215
+"['Light=Day', 'Time=Morning', 'Visibility=Low']",3,12209,0.012206363425500091
+"['Light=Day', 'Time=Morning', 'Weather=Fog/Haze']",3,10764,0.01076167547809673
+"['Time=Morning', 'Visibility=Good', 'Weather=Clear/Fair']",3,139785,0.13975481296040054
+"['Light=Day', 'Road=Junction', 'Weather=Cloudy']",3,21299,0.021294400409511544
+"['Road=Junction', 'Time=Morning', 'Visibility=Good']",3,20513,0.020508570148847848
+"['Light=Night', 'Time=Morning', 'Weather=Cloudy']",3,19492,0.01948779063722236
+"['Road=Junction', 'Time=Afternoon', 'Visibility=Good']",3,24656,0.024650675454101913
+"['Light=Night', 'Road=Crossing', 'Road=TrafficSignal']",3,18280,0.0182760523726875
+"['Light=Night', 'Road=Crossing', 'Visibility=Good']",3,26592,0.026586257368408424
+"['Light=Night', 'Road=TrafficSignal', 'Time=Overnight']",3,10823,0.01082066273684884
+"['Light=Night', 'Road=TrafficSignal', 'Weather=Cloudy']",3,15774,0.015770593551792812
+"['Light=Night', 'Time=Overnight', 'Visibility=Good']",3,85545,0.08552652627032561
+"['Road=Crossing', 'Road=TrafficSignal', 'Weather=Cloudy']",3,33302,0.03329480832140258
+"['Road=Crossing', 'Visibility=Good', 'Weather=Cloudy']",3,51162,0.05115095139449879
+"['Time=Overnight', 'Visibility=Good', 'Weather=Cloudy']",3,34146,0.03413862605677174
+"['Road=Crossing', 'Time=Morning', 'Weather=Cloudy']",3,19434,0.019429803162516895
+"['Time=Afternoon', 'Visibility=Good', 'Weather=Clear/Fair']",3,160676,0.16064130147888056
+"['Light=Night', 'Time=Overnight', 'Weather=Clear/Fair']",3,45984,0.04597406960096619
+"['Road=TrafficSignal', 'Time=Morning', 'Weather=Clear/Fair']",3,24030,0.024024810640901565
+"['Road=TrafficSignal', 'Visibility=Good', 'Weather=Clear/Fair']",3,62625,0.06261147592120102
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal']",3,52308,0.05229670391195502
+"['Light=Day', 'Road=Crossing', 'Time=Morning']",3,36173,0.03616518831932303
+"['Light=Day', 'Road=Crossing', 'Visibility=Good']",3,78443,0.07842605997104625
+"['Light=Day', 'Road=Crossing', 'Weather=Clear/Fair']",3,34157,0.034149623681284845
+"['Light=Day', 'Road=Stop', 'Visibility=Good']",3,17613,0.017609196413574668
+"['Road=Stop', 'Visibility=Good', 'Weather=Cloudy']",3,10365,0.010362761643485006
+"['Time=Morning', 'Visibility=Good', 'Weather=Rain/Storm']",3,14033,0.014029969526582258
+"['Light=Day', 'Road=Crossing', 'Time=Afternoon']",3,42204,0.0421948859046446
+"['Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good']",3,50456,0.050445103857566766
+"['Light=Day', 'Time=Evening', 'Visibility=Good']",3,43119,0.043109688307325617
+"['Light=Day', 'Time=Evening', 'Weather=Clear/Fair']",3,22044,0.02203923952426276
+"['Road=TrafficSignal', 'Time=Afternoon', 'Weather=Clear/Fair']",3,21679,0.021674318347236998
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Evening']",3,12017,0.012014404888544074
+"['Road=Crossing', 'Time=Evening', 'Visibility=Good']",3,17989,0.017985115215113534
+"['Road=TrafficSignal', 'Time=Evening', 'Weather=Cloudy']",3,10309,0.010306773736872835
+"['Light=Day', 'Time=Afternoon', 'Visibility=Moderate']",3,12346,0.012343333839890584
+"['Time=Afternoon', 'Visibility=Good', 'Weather=Rain/Storm']",3,19220,0.019215849376534668
+"['Road=Crossing', 'Time=Afternoon', 'Weather=Cloudy']",3,21698,0.02169331424412327
+"['Road=Junction', 'Time=Afternoon', 'Weather=Clear/Fair']",3,11449,0.01144652755004919
+"['Road=Junction', 'Visibility=Good', 'Weather=Clear/Fair']",3,30906,0.03089932574563894
+"['Light=Night', 'Time=Evening', 'Weather=Clear/Fair']",3,68849,0.06883413182752525
+"['Light=Night', 'Road=Junction', 'Time=Evening']",3,10877,0.01087465107536772
+"['Light=Night', 'Road=Crossing', 'Weather=Clear/Fair']",3,13445,0.013442096507154454
+"['Light=Night', 'Road=TrafficSignal', 'Time=Evening']",3,17836,0.017832148255976708
+"['Light=Day', 'Road=TrafficSignal', 'Time=Morning']",3,50925,0.050914002575443706
+"['Light=Day', 'Road=TrafficSignal', 'Visibility=Good']",3,101196,0.10117414638438098
+"['Light=Day', 'Time=Morning', 'Visibility=Good']",3,255105,0.2550499092196086
+"['Road=TrafficSignal', 'Time=Morning', 'Weather=Cloudy']",3,27093,0.027087149175778032
+"['Road=TrafficSignal', 'Visibility=Good', 'Weather=Cloudy']",3,65567,0.06555284058643333
+"['Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",3,135461,0.13543174674270358
+"['Light=Day', 'Time=Morning', 'Weather=Rain/Storm']",3,21208,0.021203420061266767
+"['Light=Day', 'Time=Afternoon', 'Visibility=Good']",3,324711,0.3246408775704448
+"['Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",3,159423,0.1593885720684332
+"['Light=Night', 'Time=Evening', 'Weather=Cloudy']",3,50950,0.05093899717660985
+"['Light=Night', 'Time=Morning', 'Visibility=Good']",3,39860,0.03985139209930655
+"['Light=Day', 'Time=Morning', 'Weather=Clear/Fair']",3,122556,0.12252953362073792
+"['Light=Day', 'Visibility=Good', 'Weather=Clear/Fair']",3,295371,0.29530721364185336
+"['Light=Day', 'Road=Junction', 'Time=Morning']",3,20349,0.020344605565197918
+"['Light=Day', 'Road=Junction', 'Visibility=Good']",3,43982,0.04397250193958105
+"['Road=Junction', 'Time=Morning', 'Weather=Cloudy']",3,10320,0.01031777136138594
+"['Road=Junction', 'Visibility=Good', 'Weather=Cloudy']",3,29885,0.029878546234013453
+"['Light=Day', 'Road=Junction', 'Time=Afternoon']",3,25303,0.02529753573228183
+"['Road=Junction', 'Time=Afternoon', 'Weather=Cloudy']",3,11730,0.011727466867156694
+"['Light=Night', 'Road=Crossing', 'Weather=Cloudy']",3,11935,0.011932422596719108
+"['Light=Night', 'Road=TrafficSignal', 'Visibility=Good']",3,35312,0.035304374255160885
+"['Light=Night', 'Time=Overnight', 'Weather=Cloudy']",3,35456,0.0354483431578779
+"['Road=Crossing', 'Road=TrafficSignal', 'Visibility=Good']",3,65487,0.06547285786270166
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Morning']",3,27868,0.027861981811928622
+"['Road=Crossing', 'Time=Morning', 'Visibility=Good']",3,37435,0.03742691578619018
+"['Light=Day', 'Time=Afternoon', 'Weather=Clear/Fair']",3,152037,0.1520041670999064
+"['Light=Night', 'Visibility=Good', 'Weather=Clear/Fair']",3,140272,0.1402417077911171
+"['Time=Overnight', 'Visibility=Good', 'Weather=Clear/Fair']",3,45846,0.04583609940252906
+"['Light=Night', 'Time=Morning', 'Weather=Clear/Fair']",3,18555,0.01855099298551513
+"['Light=Day', 'Road=TrafficSignal', 'Weather=Clear/Fair']",3,45035,0.04502527454069921
+"['Road=Crossing', 'Road=TrafficSignal', 'Weather=Clear/Fair']",3,29325,0.029318667167891735
+"['Road=Crossing', 'Time=Morning', 'Weather=Clear/Fair']",3,16880,0.016876354707383204
+"['Road=Crossing', 'Visibility=Good', 'Weather=Clear/Fair']",3,47327,0.047316779575611666
+"['Light=Day', 'Road=Crossing', 'Weather=Cloudy']",3,40549,0.04054024330744559
+"['Light=Night', 'Road=TrafficSignal', 'Weather=Clear/Fair']",3,17991,0.017987114783206828
+"['Light=Night', 'Visibility=Good', 'Weather=Rain/Storm']",3,15113,0.015109736296959856
+"['Light=Day', 'Visibility=Good', 'Weather=Rain/Storm']",3,32764,0.03275692450430707
+"['Light=Day', 'Road=TrafficSignal', 'Time=Afternoon']",3,51054,0.051042974717461026
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon']",3,25469,0.02546349988402505
+"['Road=Crossing', 'Time=Afternoon', 'Visibility=Good']",3,41803,0.04179397250193958
+"['Time=Evening', 'Visibility=Good', 'Weather=Clear/Fair']",3,90635,0.09061542706775337
+"['Light=Day', 'Time=Evening', 'Weather=Cloudy']",3,18031,0.018027106145072663
+"['Road=TrafficSignal', 'Time=Evening', 'Visibility=Good']",3,23707,0.02370188039383493
+"['Light=Day', 'Time=Afternoon', 'Weather=Rain/Storm']",3,28358,0.028351875994785128
+"['Light=Night', 'Road=Junction', 'Visibility=Good']",3,21387,0.021382381405616387
+"['Road=TrafficSignal', 'Time=Afternoon', 'Weather=Cloudy']",3,26111,0.026105361241971735
+"['Light=Day', 'Road=Junction', 'Weather=Clear/Fair']",3,20287,0.02028261895430587
+"['Road=Crossing', 'Time=Afternoon', 'Weather=Clear/Fair']",3,17581,0.017577203324081997
+"['Road=TrafficSignal', 'Time=Evening', 'Weather=Clear/Fair']",3,12194,0.012191366664800403
+"['Light=Night', 'Road=Junction', 'Weather=Clear/Fair']",3,10746,0.010743679365257105
+"['Road=Junction', 'Time=Evening', 'Visibility=Good']",3,12893,0.012890215713405904
+"['Road=Stop', 'Visibility=Good', 'Weather=Clear/Fair']",3,13231,0.013228142721172226
+"['Light=Night', 'Road=Crossing', 'Time=Evening']",3,13464,0.013461092404040727
+"['Light=Night', 'Time=Afternoon', 'Visibility=Good']",3,18373,0.01836903228902557
+"['Light=Day', 'Road=TrafficSignal', 'Time=Morning', 'Weather=Cloudy']",4,23809,0.023803858366592816
+"['Light=Day', 'Road=TrafficSignal', 'Visibility=Good', 'Weather=Cloudy']",4,50415,0.050404112711654285
+"['Light=Day', 'Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",4,117047,0.11702172330776553
+"['Light=Day', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",4,150715,0.15068245259024052
+"['Light=Day', 'Road=Junction', 'Visibility=Good', 'Weather=Cloudy']",4,20710,0.020705527606037097
+"['Light=Night', 'Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",4,18169,0.018165076343509803
+"['Light=Day', 'Road=Junction', 'Time=Afternoon', 'Weather=Cloudy']",4,10977,0.010974629480032314
+"['Light=Night', 'Road=Crossing', 'Road=TrafficSignal', 'Visibility=Good']",4,16789,0.016785374359138426
+"['Light=Night', 'Road=TrafficSignal', 'Visibility=Good', 'Weather=Cloudy']",4,15118,0.015114735217193087
+"['Road=Crossing', 'Road=TrafficSignal', 'Visibility=Good', 'Weather=Cloudy']",4,32382,0.032375006998488325
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Morning', 'Weather=Cloudy']",4,13329,0.013326121557743528
+"['Road=Crossing', 'Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",4,18608,0.018603981539987362
+"['Light=Night', 'Time=Overnight', 'Visibility=Good', 'Weather=Clear/Fair']",4,45137,0.045127252513457096
+"['Road=TrafficSignal', 'Time=Morning', 'Visibility=Good', 'Weather=Clear/Fair']",4,23765,0.023759867868540396
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Time=Morning']",4,24313,0.024307749526102363
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Visibility=Good']",4,48668,0.048657489982163855
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Weather=Clear/Fair']",4,21033,0.02102845785310373
+"['Light=Day', 'Road=Crossing', 'Time=Morning', 'Visibility=Good']",4,32968,0.03296088044982284
+"['Light=Day', 'Road=Crossing', 'Time=Morning', 'Weather=Clear/Fair']",4,14834,0.014830796547945644
+"['Light=Day', 'Road=Crossing', 'Visibility=Good', 'Weather=Clear/Fair']",4,33962,0.033954665792188886
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon']",4,24333,0.02432774520703528
+"['Light=Day', 'Road=Crossing', 'Time=Afternoon', 'Visibility=Good']",4,40028,0.040019355819143065
+"['Light=Day', 'Time=Evening', 'Visibility=Good', 'Weather=Clear/Fair']",4,21985,0.02198025226551065
+"['Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good', 'Weather=Clear/Fair']",4,21598,0.021593335839458678
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Evening', 'Visibility=Good']",4,11356,0.011353547633711119
+"['Road=TrafficSignal', 'Time=Evening', 'Visibility=Good', 'Weather=Cloudy']",4,10087,0.010084821678517441
+"['Light=Day', 'Road=TrafficSignal', 'Time=Afternoon', 'Weather=Cloudy']",4,24883,0.02487762643269054
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon', 'Weather=Cloudy']",4,12712,0.012709254800962992
+"['Road=Crossing', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",4,21448,0.021443368232461787
+"['Road=Junction', 'Time=Afternoon', 'Visibility=Good', 'Weather=Clear/Fair']",4,11418,0.011415534244603166
+"['Light=Day', 'Road=Crossing', 'Time=Afternoon', 'Weather=Clear/Fair']",4,16814,0.016810368960304575
+"['Light=Night', 'Time=Evening', 'Visibility=Good', 'Weather=Clear/Fair']",4,68346,0.06833124045206236
+"['Light=Night', 'Road=Crossing', 'Visibility=Good', 'Weather=Clear/Fair']",4,13317,0.013314124149183777
+"['Light=Night', 'Road=TrafficSignal', 'Time=Evening', 'Visibility=Good']",4,16682,0.016678397466147313
+"['Light=Day', 'Road=TrafficSignal', 'Time=Morning', 'Visibility=Good']",4,46005,0.04599506506594576
+"['Road=TrafficSignal', 'Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",4,25704,0.025698449134986843
+"['Light=Night', 'Time=Evening', 'Visibility=Good', 'Weather=Cloudy']",4,49220,0.049209370775912406
+"['Light=Day', 'Time=Morning', 'Visibility=Good', 'Weather=Clear/Fair']",4,121242,0.12121581738344518
+"['Light=Day', 'Road=Junction', 'Time=Morning', 'Visibility=Good']",4,17679,0.017675182160653297
+"['Light=Day', 'Road=Junction', 'Time=Afternoon', 'Visibility=Good']",4,23110,0.023105009317987316
+"['Road=Junction', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",4,11528,0.011525510489734218
+"['Light=Night', 'Road=Crossing', 'Visibility=Good', 'Weather=Cloudy']",4,11526,0.011523510921640926
+"['Light=Night', 'Time=Overnight', 'Visibility=Good', 'Weather=Cloudy']",4,33560,0.033552752605437226
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Morning', 'Visibility=Good']",4,25296,0.025290537243955306
+"['Light=Day', 'Time=Afternoon', 'Visibility=Good', 'Weather=Clear/Fair']",4,151565,0.15153226902988953
+"['Light=Night', 'Time=Morning', 'Visibility=Good', 'Weather=Clear/Fair']",4,18145,0.0181410815263903
+"['Light=Day', 'Road=TrafficSignal', 'Time=Morning', 'Weather=Clear/Fair']",4,21003,0.020998464331704353
+"['Light=Day', 'Road=TrafficSignal', 'Visibility=Good', 'Weather=Clear/Fair']",4,44739,0.04472933846289202
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Morning', 'Weather=Clear/Fair']",4,11269,0.011266566421652923
+"['Road=Crossing', 'Road=TrafficSignal', 'Visibility=Good', 'Weather=Clear/Fair']",4,29134,0.029127708414982363
+"['Road=Crossing', 'Time=Morning', 'Visibility=Good', 'Weather=Clear/Fair']",4,16709,0.01670539163540675
+"['Light=Day', 'Road=Crossing', 'Time=Morning', 'Weather=Cloudy']",4,17206,0.017202284306589776
+"['Light=Day', 'Road=Crossing', 'Visibility=Good', 'Weather=Cloudy']",4,39605,0.03959644716741184
+"['Light=Night', 'Road=TrafficSignal', 'Visibility=Good', 'Weather=Clear/Fair']",4,17819,0.017815151927183727
+"['Light=Day', 'Time=Morning', 'Visibility=Good', 'Weather=Rain/Storm']",4,11573,0.011570500771833284
+"['Light=Day', 'Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good']",4,48019,0.04800863013589065
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good']",4,24041,0.02403580826541467
+"['Light=Day', 'Road=TrafficSignal', 'Time=Afternoon', 'Weather=Clear/Fair']",4,20573,0.020568557191646606
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Weather=Cloudy']",4,25594,0.02558847288985579
+"['Light=Day', 'Time=Evening', 'Visibility=Good', 'Weather=Cloudy']",4,17846,0.01784214609644317
+"['Light=Day', 'Time=Afternoon', 'Visibility=Good', 'Weather=Rain/Storm']",4,18197,0.018193070296815887
+"['Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",4,25730,0.025724443520199636
+"['Light=Day', 'Road=Crossing', 'Time=Afternoon', 'Weather=Cloudy']",4,20777,0.020772513137162375
+"['Light=Day', 'Road=Junction', 'Time=Afternoon', 'Weather=Clear/Fair']",4,10746,0.010743679365257105
+"['Light=Day', 'Road=Junction', 'Visibility=Good', 'Weather=Clear/Fair']",4,20169,0.02016464443680165
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon', 'Weather=Clear/Fair']",4,10018,0.010015836579298871
+"['Road=Crossing', 'Time=Afternoon', 'Visibility=Good', 'Weather=Clear/Fair']",4,17529,0.01752521455365641
+"['Road=TrafficSignal', 'Time=Evening', 'Visibility=Good', 'Weather=Clear/Fair']",4,12143,0.01214037767842146
+"['Light=Night', 'Road=Junction', 'Visibility=Good', 'Weather=Clear/Fair']",4,10615,0.010612707655146488
+"['Light=Night', 'Road=Crossing', 'Time=Evening', 'Visibility=Good']",4,12664,0.012661265166723988
+"['Light=Day', 'Road=TrafficSignal', 'Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",5,22636,0.022631111679877147
+"['Light=Day', 'Road=Junction', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",5,10802,0.010799667271869276
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",5,12734,0.012731250049989202
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Time=Morning', 'Visibility=Good']",5,22163,0.022158213825813625
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Visibility=Good', 'Weather=Clear/Fair']",5,20908,0.020903484847272988
+"['Light=Day', 'Road=Crossing', 'Time=Morning', 'Visibility=Good', 'Weather=Clear/Fair']",5,14691,0.014687827429275277
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good']",5,22998,0.02299303350476297
+"['Light=Day', 'Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",5,24538,0.024532700936597696
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",5,12569,0.012566285682292625
+"['Light=Day', 'Road=Crossing', 'Time=Afternoon', 'Visibility=Good', 'Weather=Clear/Fair']",5,16767,0.016763379110112216
+"['Light=Day', 'Road=TrafficSignal', 'Time=Morning', 'Visibility=Good', 'Weather=Clear/Fair']",5,20790,0.02078551032976877
+"['Road=Crossing', 'Road=TrafficSignal', 'Time=Morning', 'Visibility=Good', 'Weather=Clear/Fair']",5,11163,0.011160589312708455
+"['Light=Day', 'Road=Crossing', 'Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",5,16511,0.01650743439417086
+"['Light=Day', 'Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good', 'Weather=Clear/Fair']",5,20498,0.02049357338814816
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Visibility=Good', 'Weather=Cloudy']",5,24952,0.024946611531909108
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Time=Morning', 'Weather=Cloudy']",5,11734,0.011731466003343278
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon', 'Weather=Cloudy']",5,12160,0.012157374007214441
+"['Light=Day', 'Road=Crossing', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",5,20546,0.020541563022387164
+"['Light=Day', 'Road=Junction', 'Time=Afternoon', 'Visibility=Good', 'Weather=Clear/Fair']",5,10718,0.01071568541195102
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Time=Morning', 'Visibility=Good', 'Weather=Cloudy']",6,11238,0.011235573116206899
+"['Light=Day', 'Road=Crossing', 'Road=TrafficSignal', 'Time=Afternoon', 'Visibility=Good', 'Weather=Cloudy']",6,12028,0.01202540251305718

@@ -1,0 +1,26 @@
+{
+    "Dataset_Sizes": {
+        "100K": 99643,
+        "500K": 500602,
+        "1M": 1000216
+    },
+    "Detailed_Analysis_Datasets": [
+        "100K",
+        "500K",
+        "1M"
+    ],
+    "Support_Thresholds": [
+        0.01,
+        0.02
+    ],
+    "Confidence_Threshold": 0.5,
+    "Absolute_Interest_Threshold": 0.5,
+    "PCY_Hash_Buckets": 100,
+    "Spark_Version": "4.0.5",
+    "Spark_Master": "local[*]",
+    "Default_Parallelism": 2,
+    "Timing_Method": "Single-run execution time",
+    "Dataset_Loading_Excluded": true,
+    "Transaction_Preprocessing_Excluded": true,
+    "Initial_Cache_Materialization_Excluded": true
+}

@@ -1,0 +1,2 @@
+Total_Transactions,Minimum_Support,Minimum_Support_Count,Unique_Items,Frequent_Singletons,Total_Buckets,Frequent_Buckets,Infrequent_Buckets,Bitmap_Bytes,Total_Possible_Pairs,Apriori_Candidate_Pairs,PCY_Candidate_Pairs,Additional_Pruned_Pairs,Non_Zero_Candidate_Pairs,Zero_Support_Candidate_Pairs,Frequent_Pairs,Total_Frequent_Itemsets
+500602,0.01,5007,19,18,100,58,42,13,171,153,130,23,114,16,78,96
