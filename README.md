@@ -53,8 +53,8 @@ The cleaned data is stored in Parquet format for efficient processing with Spark
 ```text
 .
 ├── notebooks/
-│   ├── 01-data-analysis.ipynb
-│   ├── 02-data-cleaning.ipynb
+│   ├── 01_data_analysis.ipynb
+│   ├── 02_data_cleaning.ipynb
 │   ├── 03_Accident_Severity_Prediction.ipynb
 │   ├── 03_SON_Frequent_Itemsets.ipynb
 │   ├── 04_Apriori_PCY_Implementation.ipynb
@@ -73,8 +73,8 @@ The cleaned data is stored in Parquet format for efficient processing with Spark
 
 | Notebook | Description |
 |---|---|
-| [Data Analysis](notebooks/01-data-analysis.ipynb) | Examines data quality, missing values, reporting patterns, and accident severity distributions. |
-| [Data Cleaning](notebooks/02-data-cleaning.ipynb) | Performs preprocessing, creates derived features, and generates the cleaned Parquet datasets and samples. |
+| [Data Analysis](notebooks/01_data_analysis.ipynb) | Examines data quality, missing values, reporting patterns, and accident severity distributions. |
+| [Data Cleaning](notebooks/02_data_cleaning.ipynb) | Performs preprocessing, creates derived features, and generates the cleaned Parquet datasets and samples. |
 | [Apriori and PCY](notebooks/04_Apriori_PCY_Implementation.ipynb) | Implements frequent itemset mining, hash-based candidate pruning, association rules, and performance comparisons. |
 | [SON Frequent Itemset Mining](notebooks/03_SON_Frequent_Itemsets.ipynb) | Implements two-pass SON, validates results, and evaluates support thresholds, scalability, and partition configurations. |
 | [Accident Severity Prediction](notebooks/03_Accident_Severity_Prediction.ipynb) | Implements a majority-class baseline, Decision Tree, and class-weighted Decision Tree using Spark MLlib. |
@@ -112,8 +112,8 @@ The data-analysis, cleaning and MinHash/LSH notebooks were developed in Kaggle N
 
 The following notebooks use the original dataset:
 
-- `01-data-analysis.ipynb`
-- `02-data-cleaning.ipynb`
+- `01_data_analysis.ipynb`
+- `02_data_cleaning.ipynb`
 
 They were developed for Kaggle Notebooks.
 
@@ -121,8 +121,8 @@ To reproduce the preprocessing:
 
 1. Download or attach the original US Accidents dataset from Kaggle.
 2. Ensure `US_Accidents_March23.csv` is available under `/kaggle/input`.
-3. Run `01-data-analysis.ipynb` to reproduce the data exploration.
-4. Run `02-data-cleaning.ipynb` to generate the cleaned dataset and samples.
+3. Run `01_data_analysis.ipynb` to reproduce the data exploration.
+4. Run `02_data_cleaning.ipynb` to generate the cleaned dataset and samples.
 
 The notebooks use local Spark execution with `local[*]`. The analysis notebook configures 20 GB of driver memory, and the cleaning notebook configures 24 GB.
 
