@@ -5,7 +5,7 @@
 
 ## Project Overview
 
-This project analyzes the US Accidents (2016–2023) dataset using PySpark to discover frequent driving-condition patterns, examine their relationships with accident severity, and evaluate the scalability of different data mining techniques.
+This project analyzes the US Accidents (2016–2023) dataset using PySpark to discover frequent driving-condition patterns, find locations with similar accident-condition patterns, examine how these conditions relate to accident severity, and evaluate the scalability of different data mining techniques.
 
 The project includes:
 
@@ -13,10 +13,13 @@ The project includes:
 - **PCY:** Hash-based candidate reduction for frequent pair mining.
 - **SON:** Partition-based frequent itemset mining using local Apriori and global counting.
 - **Spark MLlib:** Accident severity prediction using Decision Tree classifiers.
+- **MinHash and LSH:** Finding locations with similar accident-condition profiles, compared with exact Jaccard similarity across all location pairs.
 
 The mining experiments evaluate support thresholds, candidate generation, correctness, execution time, and scalability across different dataset sizes.
 
 A separate classification experiment investigates the relationship between driving conditions and reported accident severity.
+
+A location-similarity experiment uses MinHash and locality-sensitive hashing (LSH) to find grid cells and cities with similar unusual conditions, and measures when LSH becomes faster than exact comparison.
 
 **Severity interpretation:** The dataset's `Severity` field represents the reported impact on traffic flow, not injury severity. The analysis focuses on patterns among recorded accidents and does not estimate the probability of an accident occurring.
 
@@ -30,7 +33,7 @@ The cleaned dataset contains 38 columns. Three reproducible, nested samples were
 
 ### Dataset Downloads
 
-[Download the cleaned Parquet datasets from Google Drive](https://drive.google.com/drive/folders/17W10DOZikR6-5uJqKmB7UkmKI1WYJzJ0)
+[Download the cleaned Parquet datasets from Google Drive](https://drive.google.com/drive/folders/11vfvV9l98wXilwkDosCFOJJduXqUXoCj)
 
 | Dataset | Filename | Records |
 |---|---|---:|
@@ -54,12 +57,14 @@ The cleaned data is stored in Parquet format for efficient processing with Spark
 │   ├── 02-data-cleaning.ipynb
 │   ├── 03_Accident_Severity_Prediction.ipynb
 │   ├── 03_SON_Frequent_Itemsets.ipynb
-│   └── 04_Apriori_PCY_Implementation.ipynb
+│   ├── 04_Apriori_PCY_Implementation.ipynb
+│   └── 05_minhash_lsh.ipynb
 │
 ├── results/
 │   ├── Apriori_PCY_Results/
 │   ├── son/
-│   └── ml/
+│   ├── ml/
+│   └── minhash_lsh/
 │
 └── README.md
 ```
@@ -73,6 +78,7 @@ The cleaned data is stored in Parquet format for efficient processing with Spark
 | [Apriori and PCY](notebooks/04_Apriori_PCY_Implementation.ipynb) | Implements frequent itemset mining, hash-based candidate pruning, association rules, and performance comparisons. |
 | [SON Frequent Itemset Mining](notebooks/03_SON_Frequent_Itemsets.ipynb) | Implements two-pass SON, validates results, and evaluates support thresholds, scalability, and partition configurations. |
 | [Accident Severity Prediction](notebooks/03_Accident_Severity_Prediction.ipynb) | Implements a majority-class baseline, Decision Tree, and class-weighted Decision Tree using Spark MLlib. |
+| [MinHash and LSH Location Similarity](notebooks/05_minhash_lsh.ipynb) | Builds location profiles, computes exact Jaccard similarity for all location pairs, and evaluates MinHash/LSH banding, Spark's `approxSimilarityJoin`, scaling up to the full dataset, and a Michigan case study. |
 
 ## Environment and Dependencies
 
@@ -88,6 +94,8 @@ Main libraries include:
 
 The saved Apriori/PCY, SON, and ML experiments record Apache Spark version 4.0.5.
 
+The MinHash/LSH notebook was run on Kaggle with Apache Spark 4.0.4 (`local[*]`, 4 cores, 24 GB driver memory) and uses PySpark, Pandas, NumPy and Matplotlib.
+
 The notebooks contain their own PySpark installation cells. A compatible environment can also be prepared using:
 
 ```bash
@@ -96,7 +104,7 @@ pip install pyspark==4.0.5 pandas numpy matplotlib seaborn
 
 Spark requires a compatible Java runtime.
 
-The data-analysis and cleaning notebooks were developed in Kaggle Notebooks, while the mining and ML notebooks support Google Colab or a compatible Jupyter environment.
+The data-analysis, cleaning and MinHash/LSH notebooks were developed in Kaggle Notebooks, while the Apriori/PCY, SON and ML notebooks support Google Colab or a compatible Jupyter environment. Instructions for running the MinHash/LSH sample experiments in Colab are given below.
 
 ## Running the Notebooks
 
@@ -120,7 +128,7 @@ The notebooks use local Spark execution with `local[*]`. The analysis notebook c
 
 Generated files are written under `/kaggle/working`. The cleaning notebook exports its Parquet datasets under `/kaggle/working/downloads/`.
 
-The cleaned Parquet datasets can also be downloaded directly using the Google Drive link above. Reprocessing the original CSV is not necessary to run the mining and ML experiments.
+The cleaned Parquet datasets can also be downloaded directly using the Google Drive link above. Reprocessing the original CSV is not necessary to run the mining, similarity and ML experiments.
 
 ### 2. Apriori, PCY, and SON
 
@@ -183,6 +191,57 @@ Running the notebook from the beginning reproduces the feature preparation, trai
 
 The mining and ML notebooks can be executed independently using the cleaned datasets.
 
+### 4. MinHash and LSH Location Similarity
+
+The notebook uses all four cleaned datasets from the [project Google Drive folder](https://drive.google.com/drive/folders/11vfvV9l98wXilwkDosCFOJJduXqUXoCj):
+
+```text
+us_accidents_sample_100k.parquet
+us_accidents_sample_500k.parquet
+us_accidents_sample_1m.parquet
+us_accidents_cleaned_v1.parquet
+```
+
+The notebook was developed and run on Kaggle Notebooks:
+
+1. Download the four Parquet files from the Google Drive folder.
+2. Upload them to Kaggle as a private dataset and attach it to the notebook. The notebook searches all folders under `/kaggle/input`, so the dataset name does not matter.
+3. Run all cells from the beginning. Use **Save Version → Save & Run All** for the full run, because the full-dataset scaling step is long.
+4. Results are written to `lsh_results/` in the working directory (CSV tables, `figures/`, `settings.json`) and zipped as `minhash_lsh_results.zip`.
+
+To run in another environment, set `DATA_ROOT` to the folder containing the Parquet files and `RESULTS_DIR` to an output folder in the settings cell. 
+
+To run the 100K–1M experiments in Google Colab:
+
+1. Place the four Parquet files in a Google Drive folder, for example `MyDrive/CIS5570_Project/data/`.
+2. In the Spark setup cell, install the same Spark version and lower the driver memory to fit the Colab machine:
+
+   ```python
+   !pip install -q pyspark==4.0.4
+   ```
+
+   ```python
+   .config("spark.driver.memory", "10g")
+   ```
+
+3. In the settings cell, mount Google Drive and set the data and output folders:
+
+   ```python
+   from google.colab import drive
+   drive.mount("/content/drive")
+
+   DATA_ROOT = Path("/content/drive/MyDrive/CIS5570_Project/data")
+   RESULTS_DIR = Path("/content/drive/MyDrive/CIS5570_Project/lsh_results")
+   ```
+
+4. Limit scaling to the samples:
+
+   ```python
+   SCALING_PLAN = {"items": ["100K", "500K", "1M"], "pairs": ["100K", "500K", "1M"]}
+   ```
+
+5. Run Sections 1–7. Section 8 (Michigan case study) and full-dataset scaling read the full cleaned dataset and were run on Kaggle with 24 GB driver memory, which may exceed a standard Colab session.
+
 ## Transaction Preparation
 
 For frequent itemset mining, each accident is converted into a transaction containing categorical driving-condition items.
@@ -214,6 +273,8 @@ An example transaction is:
 The original severity, reporting source, year, and location are excluded from the initial condition-only transactions and retained separately for further analysis.
 
 The same transaction definitions are used in Apriori, PCY, and SON to support consistent comparisons.
+
+The MinHash/LSH notebook uses its own condition items, described in its section below.
 
 ## Experiments and Results
 
@@ -335,15 +396,41 @@ The weighted model also showed considerable performance differences across repor
 
 **Results:** [Accident Severity Prediction](results/ml/)
 
+### 4. MinHash and LSH Location Similarity
+
+Each 0.01° grid cell or City_State location needs at least 20 reports. A condition or condition pair enters its profile when it occurs in at least three reports and its local share is at least 1.5 times its overall share in the dataset being analyzed. Each report is turned into 28 condition items (road flags, highway-name flag, time of day, weekend, weather groups, windy, freezing). These items are defined separately from the Apriori/PCY/SON transactions.
+
+Exact Jaccard similarity over all location pairs is the ground truth (similar = Jaccard ≥ 0.5). MinHash signatures are split into bands of rows; candidate pairs are verified exactly, so LSH can miss pairs but never reports a wrong one. Lift 1.5, the 20-report minimum and the 0.5 threshold are design choices; 0.7 and minimums of 10, 25 and 50 were also tested.
+
+**Full dataset, grid-cell pair profiles (1.76 billion location pairs):**
+
+| Method | Median Time | Speed vs Exact | Recall | Pairs Checked |
+|---|---:|---:|---:|---:|
+| Exact | 347.8 s | 1.00× | 100% | 100% |
+| LSH 10 × 2 | 355.7 s | 0.98× | 96.40% | 12.51% |
+| LSH 20 × 3 | 122.3 s | 2.84× | 94.11% | 6.72% |
+| LSH 25 × 3 | 187.7 s | 1.85× | 96.70% | 7.66% |
+| LSH 30 × 3 | 252.4 s | 1.38× | 98.64% | 8.29% |
+
+- At the 1M sample and below, exact comparison was faster than every LSH setting; LSH became faster only on the full dataset's grid-cell pairs.
+- For single-item grid-cell profiles in the 1M sample, using the same 20 hash values, banding (10 × 2) checked 21% of pairs at 98.65% recall, compared with 49% for Spark-style one-row tables (20 × 1).
+- Spark's `approxSimilarityJoin` with 5 tables found exactly the same pairs as our 5 × 1 banding.
+- **Michigan case study:** against national shares, winter conditions make up 43% of a Michigan grid-cell profile and 26,761 grid-cell pairs are similar; against Michigan's own shares, 26% and 5,418 pairs.
+
+Timings are medians of two runs; they measure the similarity search over prepared, cached profiles. 335 automatic checks passed.
+
+**Results:** [MinHash and LSH](results/minhash_lsh/)
+
 ## Experimental Outputs
 
-The repository contains exported experiment results in three directories:
+The repository contains exported experiment results in four directories:
 
 | Directory | Contents |
 |---|---|
 | [Apriori and PCY](results/Apriori_PCY_Results/) | Frequent itemsets, frequent pairs, association rules, candidate statistics, runtime comparisons, and figures |
 | [SON](results/son/) | Frequent itemsets, correctness and support comparisons, scalability results, partition experiments, severity analysis, and figures |
 | [ML](results/ml/) | Model evaluation metrics, confusion matrices, feature importance, reporting-source performance, and figures |
+| [MinHash and LSH](results/minhash_lsh/) | Location profiles, exact and LSH results, banding comparison, threshold and minimum-records sensitivity, scaling runs, Michigan case study, checks, settings and figures |
 
 The notebooks also generate output files when executed.
 
@@ -352,6 +439,7 @@ The notebooks also generate output files when executed.
 | Apriori and PCY | `results/apriori_pcy/` |
 | SON | `son_results/` |
 | Severity Prediction | `ml_results/` |
+| MinHash and LSH | `lsh_results/` |
 
 These paths are relative to the notebook's working directory. The exported results are organized under the repository's `results/` directory.
 
@@ -371,14 +459,19 @@ The severity prediction experiment uses a random train/test split on the 100K sa
 
 Differences in reporting sources, class distributions, and dataset coverage may affect the observed severity patterns and prediction results.
 
+The MinHash/LSH results use one MinHash seed (328) and two timing repeats on one machine; the size at which LSH overtakes exact comparison lies between the 1M sample and the full dataset and was not measured exactly. Location profiles describe recorded accidents, not causes or accident risk.
+
 ## Team Contributions
 
 ### Priyanka Vaishnaw
 
-- Conducted exploratory data analysis and data-quality checks on the complete accident dataset.
-- Examined missing values, reporting patterns, and severity distributions.
-- Implemented data cleaning, feature engineering, and quality checks using PySpark.
-- Generated the cleaned Parquet dataset and reproducible samples for the mining experiments.
+- Conducted exploratory data analysis and data-quality checks on the complete accident dataset (7.7M reports, 46 columns).
+- Analyzed missing values, sources, severity, durations, extreme readings and possible duplicates.
+- Cleaned the data in PySpark (46 → 38 columns), removed leakage columns and added time, highway and audit flags.
+- Created the cleaned Parquet dataset and nested 100K, 500K and 1M samples (seed 42).
+- Implemented MinHash/LSH location similarity with an exact Jaccard baseline, banding, a Spark comparison and hand-worked tests.
+- Evaluated recall, false negatives and runtime across settings, and scaled the experiments to the full dataset.
+- Conducted a Michigan case study comparing national and state baselines.
 
 ### Shreyanka Saggidi
 
@@ -405,3 +498,11 @@ Differences in reporting sources, class distributions, and dataset coverage may 
 3. J. S. Park, M.-S. Chen, and P. S. Yu, [An Effective Hash-Based Algorithm for Mining Association Rules](https://doi.org/10.1145/223784.223813), ACM SIGMOD, 1995.
 
 4. A. Savasere, E. Omiecinski, and S. B. Navathe, [An Efficient Algorithm for Mining Association Rules in Large Databases](https://www.vldb.org/conf/1995/P432.PDF), VLDB, 1995.
+
+5. A. Z. Broder, [On the Resemblance and Containment of Documents](https://doi.org/10.1109/SEQUEN.1997.666900), SEQUENCES, 1997.
+
+6. P. Indyk and R. Motwani, "Approximate Nearest Neighbors: Towards Removing the Curse of Dimensionality," ACM STOC, 1998.
+
+7. J. Leskovec, A. Rajaraman, and J. D. Ullman, *Mining of Massive Datasets*, 3rd ed., ch. 3, Cambridge University Press, 2020.
+
+8. Apache Spark, [MinHash for Jaccard Distance](https://spark.apache.org/docs/latest/ml-features.html), MLlib documentation.
