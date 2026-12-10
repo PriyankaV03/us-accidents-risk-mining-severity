@@ -1,0 +1,9 @@
+Location_Type,Bands,Rows,Method,Candidates,Candidate_%,Found,Recall,False_Negatives,False_Positives,LSH_Seconds,Exact_Seconds,Speed_vs_Exact
+Grid_Cell,10,2,Banding,155322,16.32,5248,0.9686,170,150074,1.78,0.91,0.51
+Grid_Cell,20,3,Banding,81084,8.52,5199,0.9596,219,75885,1.32,0.91,0.69
+Grid_Cell,25,3,Banding,91787,9.65,5317,0.9814,101,86470,1.58,0.91,0.58
+Grid_Cell,30,3,Banding,100268,10.54,5369,0.991,49,94899,1.31,0.91,0.69
+City_State,10,2,Banding,6486,17.47,156,0.9873,2,6330,0.85,0.35,0.41
+City_State,20,3,Banding,3293,8.87,155,0.981,3,3138,0.92,0.35,0.38
+City_State,25,3,Banding,3670,9.88,157,0.9937,1,3513,0.95,0.35,0.37
+City_State,30,3,Banding,4027,10.85,157,0.9937,1,3870,0.89,0.35,0.39

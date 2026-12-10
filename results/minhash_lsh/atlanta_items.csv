@@ -1,0 +1,11 @@
+Element,Count,Local_Share_%,Overall_Share_%,Lift,In_Profile
+R_Junction,72,22.15,7.37,3.01,True
+R_Highway_Name,251,77.23,50.13,1.54,True
+W_Rain,31,9.54,6.56,1.45,False
+T_Late_20_5,83,25.54,19.27,1.33,False
+T_Night,122,37.54,30.73,1.22,False
+T_Weekend,62,19.08,15.95,1.2,False
+T_Midday_10_15,115,35.38,31.34,1.13,False
+W_Cloudy,139,42.77,41.02,1.04,False
+W_Clear,145,44.62,44.05,1.01,False
+T_Rush_PM_16_19,79,24.31,24.44,0.99,False

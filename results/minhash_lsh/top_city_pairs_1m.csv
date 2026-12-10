@@ -1,0 +1,11 @@
+Location_A,Location_B,Jaccard,Items_Total,Shared,Not_Shared
+"Ashby, MN","Columbus, MT",1.0,8,"['R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Fog_Haze', 'W_Windy', 'W_Freezing_32F']",[]
+"Ashby, MN","Huntington, OR",1.0,8,"['R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Fog_Haze', 'W_Windy', 'W_Freezing_32F']",[]
+"Columbus, MT","Huntington, OR",1.0,8,"['R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Fog_Haze', 'W_Windy', 'W_Freezing_32F']",[]
+"Fairmont, MN","Melrose, MN",1.0,8,"['R_Junction', 'R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Windy', 'W_Freezing_32F']",[]
+"Bedford, OH","Warfordsburg, PA",1.0,7,"['R_Highway_Name', 'T_Rush_AM_6_9', 'W_Snow_Ice', 'W_Rain', 'W_Fog_Haze', 'W_Windy', 'W_Freezing_32F']",[]
+"Big Timber, MT","Blue Earth, MN",1.0,7,"['R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Windy', 'W_Freezing_32F']",[]
+"Big Timber, MT","Clarks Grove, MN",1.0,7,"['R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Windy', 'W_Freezing_32F']",[]
+"Big Timber, MT","Deer Lodge, MT",1.0,7,"['R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Windy', 'W_Freezing_32F']",[]
+"Big Timber, MT","Elgin, OR",1.0,7,"['R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Windy', 'W_Freezing_32F']",[]
+"Big Timber, MT","Evanston, WY",1.0,7,"['R_Highway_Name', 'T_Night', 'T_Late_20_5', 'T_Weekend', 'W_Snow_Ice', 'W_Windy', 'W_Freezing_32F']",[]

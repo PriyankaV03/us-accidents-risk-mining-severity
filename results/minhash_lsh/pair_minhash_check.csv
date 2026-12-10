@@ -1,0 +1,3 @@
+Location_Type,Pairs_Compared,Mean_Abs_Difference,Correlation
+Grid_Cell,199981,0.0185,0.9689
+City_State,199949,0.0181,0.9642

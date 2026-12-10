@@ -1,0 +1,16 @@
+Element,Count,Local_Share_%,Overall_Share_%,Lift,In_Profile
+R_Junction + W_Rain,11,3.38,0.54,6.32,True
+R_Junction + W_Fog_Haze,3,0.92,0.2,4.6,True
+R_Junction + W_Thunder,1,0.31,0.07,4.38,False
+T_Late_20_5 + W_Thunder,2,0.62,0.15,4.08,False
+R_Junction + T_Night,31,9.54,2.44,3.92,True
+R_Junction + T_Rush_PM_16_19,20,6.15,1.77,3.48,True
+T_Night + W_Thunder,2,0.62,0.19,3.32,False
+R_Junction + R_Highway_Name,65,20.0,6.27,3.19,True
+R_Junction + T_Weekend,13,4.0,1.27,3.16,True
+R_Junction + W_Cloudy,30,9.23,3.09,2.99,True
+R_Junction + T_Late_20_5,15,4.62,1.59,2.9,True
+R_Junction + T_Midday_10_15,21,6.46,2.24,2.88,True
+T_Late_20_5 + W_Rain,12,3.69,1.29,2.85,True
+R_Junction + T_Rush_AM_6_9,16,4.92,1.76,2.8,True
+T_Night + W_Rain,18,5.54,2.11,2.63,True

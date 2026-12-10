@@ -1,0 +1,5 @@
+Baseline,Location_Type,Locations,Empty_Profiles,Avg_Size_All,Avg_Size_Non_Empty,Max_Size
+National shares,Grid_Cell,1381,0,23.8,23.8,107
+National shares,City_State,273,0,27.58,27.58,111
+Michigan shares,Grid_Cell,1381,1,18.14,18.16,89
+Michigan shares,City_State,273,0,19.97,19.97,123

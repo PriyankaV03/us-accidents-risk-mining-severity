@@ -1,0 +1,19 @@
+{
+  "DATA_FILES": "{'100K': 'us_accidents_sample_100k.parquet', '500K': 'us_accidents_sample_500k.parquet', '1M': 'us_accidents_sample_1m.parquet', 'Full': 'us_accidents_cleaned_v1.parquet'}",
+  "MAIN_SAMPLE": "1M",
+  "GRID_DECIMALS": "2",
+  "MIN_RECORDS": "20",
+  "MIN_LIFT": "1.5",
+  "MIN_ITEM_COUNT": "3",
+  "FREEZING_F": "32",
+  "SIMILARITY_THRESHOLD": "0.5",
+  "SENSITIVITY_THRESHOLD": "0.7",
+  "LSH_SEED": "328",
+  "BAND_SETTINGS": "[(5, 1), (20, 1), (10, 2), (20, 3), (25, 3), (30, 3), (20, 4)]",
+  "SCALING_PLAN": "{'items': ['100K', '500K', '1M'], 'pairs': ['100K', '500K', '1M', 'Full']}",
+  "SCALING_BAND_SETTINGS": "[(10, 2), (20, 3), (25, 3), (30, 3)]",
+  "REPEATS": "2",
+  "CASE_STUDY_STATE": "MI",
+  "spark_version": "4.0.4",
+  "cores": "4"
+}

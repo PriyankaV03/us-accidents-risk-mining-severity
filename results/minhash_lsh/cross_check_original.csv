@@ -1,0 +1,5 @@
+Method,Original,Optimized
+"Exact (pairs, similar)","(9699810, 431132)","(9699810, 431132)"
+"LSH 5x1 (candidates, found)","(2990644, 413240)","(2990644, 413240)"
+"LSH 10x2 (candidates, found)","(1967268, 418468)","(1967268, 418468)"
+"LSH 20x3 (candidates, found)","(1402854, 414665)","(1402854, 414665)"

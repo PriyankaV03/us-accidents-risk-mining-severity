@@ -1,0 +1,336 @@
+Check
+28 condition items
+378 possible pairs
+pair numbers are 0..377 with no gaps or repeats
+"pair number of (Junction, Rain) points to its name"
+T1: Thunder wins over Rain
+"T2: Snow/Ice, Windy and Freezing together"
+T3: missing weather and temperature give no weather item
+T3: missing city becomes '(no city)'
+"T4: 22:00 on Sunday is Late, Weekend and Night"
+T5: Junction + Rain pair is present
+every record has k(k-1)/2 pairs
+T6: grid cell rounded to 2 decimals
+A: profile is exactly {Junction}
+B: empty profile
+C: excluded (fewer than MIN_RECORDS records)
+pair profiles use 6 words
+5 profiles give 10 pairs
+bitmask Jaccard matches the hand calculation for every pair
+exact: 3 similar pairs and 1 identical pair
+banding 5x1 finds the same pairs as Spark's join with 5 tables
+identical pair A-C is found
+same seed gives the same counts
+"1M: 1,000,216 rows"
+Grid_Cell: all pairs = n(n-1)/2
+"1M items Grid_Cell: Profiles = 10,593 (earlier run)"
+"1M items Grid_Cell: All_Pairs = 56,100,528 (earlier run)"
+"1M items Grid_Cell: Similar_Pairs = 2,788,883 (earlier run)"
+"1M items Grid_Cell: Identical_Profiles = 155,103 (earlier run)"
+City_State: all pairs = n(n-1)/2
+"1M items City_State: Profiles = 4,405 (earlier run)"
+"1M items City_State: All_Pairs = 9,699,810 (earlier run)"
+"1M items City_State: Similar_Pairs = 431,132 (earlier run)"
+Grid_Cell: banding 5x1 = Spark join
+City_State: banding 5x1 = Spark join
+Grid_Cell 5x1: found <= similar pairs
+Grid_Cell 5x1: all identical profiles found
+Grid_Cell 20x1: found <= similar pairs
+Grid_Cell 20x1: all identical profiles found
+Grid_Cell 10x2: found <= similar pairs
+Grid_Cell 10x2: all identical profiles found
+Grid_Cell 20x3: found <= similar pairs
+Grid_Cell 20x3: all identical profiles found
+Grid_Cell 25x3: found <= similar pairs
+Grid_Cell 25x3: all identical profiles found
+Grid_Cell 30x3: found <= similar pairs
+Grid_Cell 30x3: all identical profiles found
+Grid_Cell 20x4: found <= similar pairs
+Grid_Cell 20x4: all identical profiles found
+City_State 5x1: found <= similar pairs
+City_State 5x1: all identical profiles found
+City_State 20x1: found <= similar pairs
+City_State 20x1: all identical profiles found
+City_State 10x2: found <= similar pairs
+City_State 10x2: all identical profiles found
+City_State 20x3: found <= similar pairs
+City_State 20x3: all identical profiles found
+City_State 25x3: found <= similar pairs
+City_State 25x3: all identical profiles found
+City_State 30x3: found <= similar pairs
+City_State 30x3: all identical profiles found
+City_State 20x4: found <= similar pairs
+City_State 20x4: all identical profiles found
+City_State exact: original = optimized
+City_State LSH 5x1: original = optimized
+City_State LSH 10x2: original = optimized
+City_State LSH 20x3: original = optimized
+Grid_Cell 5x1: found <= similar pairs
+Grid_Cell 5x1: all identical profiles found
+Grid_Cell 10x2: found <= similar pairs
+Grid_Cell 10x2: all identical profiles found
+Grid_Cell 20x3: found <= similar pairs
+Grid_Cell 20x3: all identical profiles found
+Grid_Cell 20x4: found <= similar pairs
+Grid_Cell 20x4: all identical profiles found
+Grid_Cell 5x1: candidates do not depend on the threshold
+Grid_Cell 10x2: candidates do not depend on the threshold
+Grid_Cell 20x3: candidates do not depend on the threshold
+Grid_Cell 20x4: candidates do not depend on the threshold
+City_State 5x1: found <= similar pairs
+City_State 5x1: all identical profiles found
+City_State 10x2: found <= similar pairs
+City_State 10x2: all identical profiles found
+City_State 20x3: found <= similar pairs
+City_State 20x3: all identical profiles found
+City_State 20x4: found <= similar pairs
+City_State 20x4: all identical profiles found
+City_State 5x1: candidates do not depend on the threshold
+City_State 10x2: candidates do not depend on the threshold
+City_State 20x3: candidates do not depend on the threshold
+City_State 20x4: candidates do not depend on the threshold
+"1M pairs Grid_Cell: Profiles = 10,812 (earlier run)"
+"1M pairs Grid_Cell: All_Pairs = 58,444,266 (earlier run)"
+"1M pairs Grid_Cell: Similar_Pairs = 390,175 (earlier run)"
+Grid_Cell 5x1: found <= similar pairs
+Grid_Cell 5x1: all identical profiles found
+Grid_Cell 20x1: found <= similar pairs
+Grid_Cell 20x1: all identical profiles found
+Grid_Cell 10x2: found <= similar pairs
+Grid_Cell 10x2: all identical profiles found
+Grid_Cell 20x3: found <= similar pairs
+Grid_Cell 20x3: all identical profiles found
+Grid_Cell 25x3: found <= similar pairs
+Grid_Cell 25x3: all identical profiles found
+Grid_Cell 30x3: found <= similar pairs
+Grid_Cell 30x3: all identical profiles found
+Grid_Cell 20x4: found <= similar pairs
+Grid_Cell 20x4: all identical profiles found
+City_State 5x1: found <= similar pairs
+City_State 5x1: all identical profiles found
+City_State 20x1: found <= similar pairs
+City_State 20x1: all identical profiles found
+City_State 10x2: found <= similar pairs
+City_State 10x2: all identical profiles found
+City_State 20x3: found <= similar pairs
+City_State 20x3: all identical profiles found
+City_State 25x3: found <= similar pairs
+City_State 25x3: all identical profiles found
+City_State 30x3: found <= similar pairs
+City_State 30x3: all identical profiles found
+City_State 20x4: found <= similar pairs
+City_State 20x4: all identical profiles found
+Grid_Cell 5x1: found <= similar pairs
+Grid_Cell 5x1: all identical profiles found
+Grid_Cell 10x2: found <= similar pairs
+Grid_Cell 10x2: all identical profiles found
+Grid_Cell 20x3: found <= similar pairs
+Grid_Cell 20x3: all identical profiles found
+Grid_Cell 20x4: found <= similar pairs
+Grid_Cell 20x4: all identical profiles found
+Grid_Cell 5x1: candidates do not depend on the threshold
+Grid_Cell 10x2: candidates do not depend on the threshold
+Grid_Cell 20x3: candidates do not depend on the threshold
+Grid_Cell 20x4: candidates do not depend on the threshold
+City_State 5x1: found <= similar pairs
+City_State 5x1: all identical profiles found
+City_State 10x2: found <= similar pairs
+City_State 10x2: all identical profiles found
+City_State 20x3: found <= similar pairs
+City_State 20x3: all identical profiles found
+City_State 20x4: found <= similar pairs
+City_State 20x4: all identical profiles found
+City_State 5x1: candidates do not depend on the threshold
+City_State 10x2: candidates do not depend on the threshold
+City_State 20x3: candidates do not depend on the threshold
+City_State 20x4: candidates do not depend on the threshold
+MIN_RECORDS 20 items Grid_Cell: same as main analysis
+MIN_RECORDS 20 items City_State: same as main analysis
+MIN_RECORDS 20 pairs Grid_Cell: same as main analysis
+MIN_RECORDS 20 pairs City_State: same as main analysis
+"100K: 99,643 rows"
+100K items Grid_Cell 10x2: identical profiles found
+100K items Grid_Cell 20x3: identical profiles found
+100K items Grid_Cell 25x3: identical profiles found
+100K items Grid_Cell 30x3: identical profiles found
+100K items Grid_Cell 10x2: identical profiles found
+100K items Grid_Cell 20x3: identical profiles found
+100K items Grid_Cell 25x3: identical profiles found
+100K items Grid_Cell 30x3: identical profiles found
+100K items Grid_Cell: Profiles = 123 (earlier run)
+"100K items Grid_Cell: All_Pairs = 7,503 (earlier run)"
+100K items Grid_Cell: Similar_Pairs = 397 (earlier run)
+100K items Grid_Cell: Identical_Profiles = 15 (earlier run)
+100K items City_State 10x2: identical profiles found
+100K items City_State 20x3: identical profiles found
+100K items City_State 25x3: identical profiles found
+100K items City_State 30x3: identical profiles found
+100K items City_State 10x2: identical profiles found
+100K items City_State 20x3: identical profiles found
+100K items City_State 25x3: identical profiles found
+100K items City_State 30x3: identical profiles found
+100K items City_State: Profiles = 788 (earlier run)
+"100K items City_State: All_Pairs = 310,078 (earlier run)"
+"100K items City_State: Similar_Pairs = 12,833 (earlier run)"
+100K items City_State: Identical_Profiles = 845 (earlier run)
+100K pairs Grid_Cell 10x2: identical profiles found
+100K pairs Grid_Cell 20x3: identical profiles found
+100K pairs Grid_Cell 25x3: identical profiles found
+100K pairs Grid_Cell 30x3: identical profiles found
+100K pairs Grid_Cell 10x2: identical profiles found
+100K pairs Grid_Cell 20x3: identical profiles found
+100K pairs Grid_Cell 25x3: identical profiles found
+100K pairs Grid_Cell 30x3: identical profiles found
+100K pairs Grid_Cell: Profiles = 125 (earlier run)
+"100K pairs Grid_Cell: All_Pairs = 7,750 (earlier run)"
+100K pairs Grid_Cell: Similar_Pairs = 108 (earlier run)
+100K pairs City_State 10x2: identical profiles found
+100K pairs City_State 20x3: identical profiles found
+100K pairs City_State 25x3: identical profiles found
+100K pairs City_State 30x3: identical profiles found
+100K pairs City_State 10x2: identical profiles found
+100K pairs City_State 20x3: identical profiles found
+100K pairs City_State 25x3: identical profiles found
+100K pairs City_State 30x3: identical profiles found
+100K pairs City_State: Profiles = 823 (earlier run)
+"100K pairs City_State: All_Pairs = 338,253 (earlier run)"
+"100K pairs City_State: Similar_Pairs = 1,221 (earlier run)"
+"500K: 500,602 rows"
+500K items Grid_Cell 10x2: identical profiles found
+500K items Grid_Cell 20x3: identical profiles found
+500K items Grid_Cell 25x3: identical profiles found
+500K items Grid_Cell 30x3: identical profiles found
+500K items Grid_Cell 10x2: identical profiles found
+500K items Grid_Cell 20x3: identical profiles found
+500K items Grid_Cell 25x3: identical profiles found
+500K items Grid_Cell 30x3: identical profiles found
+"500K items Grid_Cell: Profiles = 4,527 (earlier run)"
+"500K items Grid_Cell: All_Pairs = 10,244,601 (earlier run)"
+"500K items Grid_Cell: Similar_Pairs = 549,606 (earlier run)"
+500K items City_State 10x2: identical profiles found
+500K items City_State 20x3: identical profiles found
+500K items City_State 25x3: identical profiles found
+500K items City_State 30x3: identical profiles found
+500K items City_State 10x2: identical profiles found
+500K items City_State 20x3: identical profiles found
+500K items City_State 25x3: identical profiles found
+500K items City_State 30x3: identical profiles found
+"500K items City_State: Profiles = 2,902 (earlier run)"
+"500K items City_State: All_Pairs = 4,209,351 (earlier run)"
+500K pairs Grid_Cell 10x2: identical profiles found
+500K pairs Grid_Cell 20x3: identical profiles found
+500K pairs Grid_Cell 25x3: identical profiles found
+500K pairs Grid_Cell 30x3: identical profiles found
+500K pairs Grid_Cell 10x2: identical profiles found
+500K pairs Grid_Cell 20x3: identical profiles found
+500K pairs Grid_Cell 25x3: identical profiles found
+500K pairs Grid_Cell 30x3: identical profiles found
+500K pairs City_State 10x2: identical profiles found
+500K pairs City_State 20x3: identical profiles found
+500K pairs City_State 25x3: identical profiles found
+500K pairs City_State 30x3: identical profiles found
+500K pairs City_State 10x2: identical profiles found
+500K pairs City_State 20x3: identical profiles found
+500K pairs City_State 25x3: identical profiles found
+500K pairs City_State 30x3: identical profiles found
+"1M: 1,000,216 rows"
+1M items Grid_Cell 10x2: identical profiles found
+1M items Grid_Cell 20x3: identical profiles found
+1M items Grid_Cell 25x3: identical profiles found
+1M items Grid_Cell 30x3: identical profiles found
+1M items Grid_Cell 10x2: identical profiles found
+1M items Grid_Cell 20x3: identical profiles found
+1M items Grid_Cell 25x3: identical profiles found
+1M items Grid_Cell 30x3: identical profiles found
+"1M items Grid_Cell: Profiles = 10,593 (earlier run)"
+"1M items Grid_Cell: All_Pairs = 56,100,528 (earlier run)"
+"1M items Grid_Cell: Similar_Pairs = 2,788,883 (earlier run)"
+"1M items Grid_Cell: Identical_Profiles = 155,103 (earlier run)"
+1M items City_State 10x2: identical profiles found
+1M items City_State 20x3: identical profiles found
+1M items City_State 25x3: identical profiles found
+1M items City_State 30x3: identical profiles found
+1M items City_State 10x2: identical profiles found
+1M items City_State 20x3: identical profiles found
+1M items City_State 25x3: identical profiles found
+1M items City_State 30x3: identical profiles found
+"1M items City_State: Profiles = 4,405 (earlier run)"
+"1M items City_State: All_Pairs = 9,699,810 (earlier run)"
+"1M items City_State: Similar_Pairs = 431,132 (earlier run)"
+1M pairs Grid_Cell 10x2: identical profiles found
+1M pairs Grid_Cell 20x3: identical profiles found
+1M pairs Grid_Cell 25x3: identical profiles found
+1M pairs Grid_Cell 30x3: identical profiles found
+1M pairs Grid_Cell 10x2: identical profiles found
+1M pairs Grid_Cell 20x3: identical profiles found
+1M pairs Grid_Cell 25x3: identical profiles found
+1M pairs Grid_Cell 30x3: identical profiles found
+"1M pairs Grid_Cell: Profiles = 10,812 (earlier run)"
+"1M pairs Grid_Cell: All_Pairs = 58,444,266 (earlier run)"
+"1M pairs Grid_Cell: Similar_Pairs = 390,175 (earlier run)"
+1M pairs City_State 10x2: identical profiles found
+1M pairs City_State 20x3: identical profiles found
+1M pairs City_State 25x3: identical profiles found
+1M pairs City_State 30x3: identical profiles found
+1M pairs City_State 10x2: identical profiles found
+1M pairs City_State 20x3: identical profiles found
+1M pairs City_State 25x3: identical profiles found
+1M pairs City_State 30x3: identical profiles found
+"Full: 7,728,394 rows"
+Full pairs Grid_Cell 10x2: identical profiles found
+Full pairs Grid_Cell 10x2: same as earlier run
+Full pairs Grid_Cell 20x3: identical profiles found
+Full pairs Grid_Cell 20x3: same as earlier run
+Full pairs Grid_Cell 25x3: identical profiles found
+Full pairs Grid_Cell 25x3: same as earlier run
+Full pairs Grid_Cell 30x3: identical profiles found
+Full pairs Grid_Cell 30x3: same as earlier run
+Full pairs Grid_Cell 10x2: identical profiles found
+Full pairs Grid_Cell 10x2: same as earlier run
+Full pairs Grid_Cell 20x3: identical profiles found
+Full pairs Grid_Cell 20x3: same as earlier run
+Full pairs Grid_Cell 25x3: identical profiles found
+Full pairs Grid_Cell 25x3: same as earlier run
+Full pairs Grid_Cell 30x3: identical profiles found
+Full pairs Grid_Cell 30x3: same as earlier run
+"Full pairs Grid_Cell: Profiles = 59,264 (earlier run)"
+"Full pairs Grid_Cell: All_Pairs = 1,756,081,216 (earlier run)"
+"Full pairs Grid_Cell: Similar_Pairs = 8,544,708 (earlier run)"
+"Full pairs Grid_Cell: Identical_Profiles = 15,240 (earlier run)"
+Full pairs City_State 10x2: identical profiles found
+Full pairs City_State 10x2: same as earlier run
+Full pairs City_State 20x3: identical profiles found
+Full pairs City_State 20x3: same as earlier run
+Full pairs City_State 25x3: identical profiles found
+Full pairs City_State 30x3: identical profiles found
+Full pairs City_State 10x2: identical profiles found
+Full pairs City_State 10x2: same as earlier run
+Full pairs City_State 20x3: identical profiles found
+Full pairs City_State 20x3: same as earlier run
+Full pairs City_State 25x3: identical profiles found
+Full pairs City_State 30x3: identical profiles found
+"Full pairs City_State: Profiles = 10,567 (earlier run)"
+"Full pairs City_State: All_Pairs = 55,825,461 (earlier run)"
+"Full pairs City_State: Similar_Pairs = 223,767 (earlier run)"
+Full pairs City_State: Identical_Profiles = 30 (earlier run)
+scaling: counts identical on every repeat
+"Full: 7,728,394 rows"
+Freezing and Snow/Ice each appear in 27 pairs
+MI Grid_Cell: all pairs = n(n-1)/2
+MI City_State: all pairs = n(n-1)/2
+Grid_Cell 10x2: found <= similar pairs
+Grid_Cell 10x2: all identical profiles found
+Grid_Cell 20x3: found <= similar pairs
+Grid_Cell 20x3: all identical profiles found
+Grid_Cell 25x3: found <= similar pairs
+Grid_Cell 25x3: all identical profiles found
+Grid_Cell 30x3: found <= similar pairs
+Grid_Cell 30x3: all identical profiles found
+City_State 10x2: found <= similar pairs
+City_State 10x2: all identical profiles found
+City_State 20x3: found <= similar pairs
+City_State 20x3: all identical profiles found
+City_State 25x3: found <= similar pairs
+City_State 25x3: all identical profiles found
+City_State 30x3: found <= similar pairs
+City_State 30x3: all identical profiles found

@@ -1,0 +1,3 @@
+Location_Type,Tables,Spark_Found,Exact_Similar,Recall,Candidates,False_Negatives,False_Positives,Spark_Seconds,Exact_Seconds
+Grid_Cell,5,2711856,2788883,0.9724,17307477,77027,14595621,46.56,1.54
+City_State,5,413240,431132,0.9585,2990644,17892,2577404,9.12,0.84

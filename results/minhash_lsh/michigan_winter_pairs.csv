@@ -1,0 +1,7 @@
+Locations,Baseline,Location_Type,Locations_With_Profile,With_Freezing_Pair_%,With_Snow_Ice_Pair_%,With_Either_%,Avg_Winter_Pairs,Winter_%_of_Profile
+All U.S.,National shares,Grid_Cell,59264,39.44,18.83,39.94,2.69,12.27
+MI,National shares,Grid_Cell,1381,97.25,74.44,97.32,9.98,42.88
+MI,Michigan shares,Grid_Cell,1380,85.43,60.43,88.62,4.6,26.13
+All U.S.,National shares,City_State,10567,63.93,41.19,64.86,6.15,22.66
+MI,National shares,City_State,273,95.6,81.32,95.6,13.01,45.55
+MI,Michigan shares,City_State,273,83.15,65.57,85.71,5.7,27.79
